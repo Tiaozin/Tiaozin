@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,50:5b21b6,100:8b5cf6&height=180&section=header&text=Olá,%20eu%20sou%20Sebastião!&fontSize=38&fontColor=fff&animation=fadeIn" alt="Olá, eu sou Sebastião!" />
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=580&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%F0%9F%8E%93;Desenvolvimento+Desktop%2C+Web+%26+Banco+de+Dados;Hardware%2C+Linux+%26+Manuten%C3%A7%C3%A3o" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=580&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%F0%9F%8E%93;Desenvolvimento+Desktop%2C+Web+%26+Banco+de+Dados;Hardware%2C+Windows+%26+Manuten%C3%A7%C3%A3o" alt="Typing SVG" />
 </div>
 
 <br>
@@ -10,7 +10,7 @@
 
 Sou estudante de Bacharelado em **Sistemas de Informação** no **IFMG – Campus São João Evangelista** (MG) e técnico em manutenção de computadores.
 
-Minha base mistura desenvolvimento de software, bancos de dados, administração Linux e diagnóstico de hardware. Na faculdade, atuo em projetos de ensino de programação, robótica (EV3), Empresa Júnior e ações de inclusão digital na comunidade.
+Minha base mistura desenvolvimento de software, bancos de dados, sistemas Windows e diagnóstico de hardware. Na faculdade, atuo em projetos de ensino de programação, robótica (EV3), Empresa Júnior e ações de inclusão digital na comunidade.
 
 <br>
 
@@ -27,6 +27,7 @@ Minha base mistura desenvolvimento de software, bancos de dados, administração
 
 - 🎓 Cursando o 6º período de Sistemas de Informação no IFMG
 - 🛠️ Evoluindo o ecossistema **NEXORA** (ferramentas desktop e web para suporte técnico)
+- 🌐 Aprofundando estudos em **redes e infraestrutura**
 - 🤝 Levando tecnologia e inclusão digital através de projetos de extensão
 - 🔧 Transformando <code>por que não funciona?</code> em <strong>agora funciona!</strong>
 
@@ -57,7 +58,6 @@ Minha base mistura desenvolvimento de software, bancos de dados, administração
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
